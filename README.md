@@ -55,6 +55,17 @@ hermes skills install backnotprop/pstack/<name>
 
 The [Hermes adapter](./docs/harness/hermes.md) maps pstack's Cursor names to Hermes's tools, models and paths.
 
+In [CodeBuddy Code](https://www.codebuddy.cn/docs/cli/plugins) (CLI or IDE), install pstack as a plugin from its own marketplace:
+
+```bash
+codebuddy plugin marketplace add zhhuak/pstack
+codebuddy plugin install pstack@pstack
+```
+
+Or from inside CodeBuddy, run `/plugin marketplace add zhhuak/pstack`, then `/plugin install pstack@pstack`, and `/reload-plugins`. For local development from a checkout, run `codebuddy --plugin-dir /path/to/pstack`. Plugin skills can be typed as `/pstack:<name>`.
+
+The [CodeBuddy adapter](./docs/harness/codebuddy.md) maps pstack's Cursor names to CodeBuddy's tools, subagent limits, models and paths.
+
 ## Skills
 
 Cursor's original README is [further down this page](#pstack).

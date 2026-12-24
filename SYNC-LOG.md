@@ -4,6 +4,7 @@ Each check against [`cursor/plugins/pstack`](https://github.com/cursor/plugins/t
 
 | Date | Upstream | Result |
 |---|---|---|
+| 2026-12-24 | 0.15.51 @ `aa9d1df` | Added CodeBuddy Code support: `mirror-assets/codebuddy-manifest.py` generating `.codebuddy-plugin/plugin.json` and `.codebuddy-plugin/marketplace.json` (versions synced from `.cursor-plugin/plugin.json`), `docs/harness/codebuddy.md` adapter, and CodeBuddy entries in `poteto-mode` Harness, `setup-pstack` (`~/.codebuddy/rules/pstack-models.md` with `alwaysApply: true`, model-only values, no `effort` on the `Agent` call), `recall`, `poteto-help`, and README Install. Verified `codebuddy plugin validate`, an install through a temporary HOME marketplace (`source: "./"`), script `--check`, and `codex-policy.py --check`. Upstream README below mirror:end unchanged. |
 | 2026-12-23 | 0.15.51 @ `aa9d1df` | Check on request. Pulled first; no new README edits on origin. No upstream change, no new issues or PRs. #25 not cut down yet; #18 still a draft; watched upstream PRs unchanged. (No check on 12-22: paused for a restart.) |
 | 2026-12-21 | 0.15.51 @ `aa9d1df` | No upstream change since the 0.15.51 sync. No new issues or PRs. #25 not cut down yet; #18 still a draft; watched upstream PRs unchanged. |
 | 2026-12-20 | 0.15.51 @ `aa9d1df` | No upstream change since the 0.15.51 sync. No new issues or PRs. #25 not cut down yet; #18 still a draft; watched upstream PRs unchanged. (Checks paused overnight for a machine restart.) |
